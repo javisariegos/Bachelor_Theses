@@ -1,0 +1,1 @@
+Parts of the code used in both theses: -Delayed Differential Equations (Mathematics), -Modelling and Optimization of Irreversible Carnot type Thermal Devices (Physics)
